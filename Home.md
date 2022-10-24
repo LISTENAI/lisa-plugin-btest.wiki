@@ -1,6 +1,10 @@
 
 ### 安装
 
+前提先有 `lisa zep 命令行工具` 环境，可从文档中心自行搭建：
+
+https://docs.listenai.com/chips/600X/application/getting_start 
+
 btest 基于 Lisa框架 进行安装，依赖 `lisa zep 命令行工具` 进行使用，版本通道包含 `beta` 和 `latest`，`beta` 为内测版本通道，`latest` 为正式对外发布通道。
 
 可执行该命令，查看dist-tags中，beta和latest对应版本
@@ -8,7 +12,13 @@ btest 基于 Lisa框架 进行安装，依赖 `lisa zep 命令行工具` 进行�
 lisa zep exec npm view @lisa-plugin/btest --registry=https://registry-lpm.listenai.com
 ```
 
-#### 安装beta
+若你从未安装过 `btest` 环境，执行:
+
+```
+lisa install @lisa-plugin/btest -g
+```
+
+#### 升级到beta
 
 配置环境变量 `LISA_ENV` 的值为 'debug'，。
 
@@ -32,7 +42,7 @@ export LISA_ENV="debug"
 lisa update btest
 ```
 
-#### 安装latest
+#### 升级到latest
 
 去掉 `LISA_ENV` 环境变量，执行以下命令即可
 
