@@ -1,7 +1,7 @@
 
 ### 安装
 
-前提先有 `lisa zep 命令行工具` 环境，可从文档中心自行搭建：
+依赖 `lisa zep 命令行工具` 环境，可从文档中心自行搭建：
 
 https://docs.listenai.com/chips/600X/application/getting_start 
 
